@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pawza Cat & Dog Pet Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">🐾 Pawza</a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Search Bar -->
+        <form class="search-bar" id="searchForm">
+          <input type="search" id="searchInput" placeholder="Search food, toys, accessories..." />
+          <button type="submit" aria-label="Search">🔍</button>
+        </form>
+
+        <button class="cart-btn" id="cartBtn" aria-label="Cart">
+          🛒 <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="btn btn-login" id="loginBtn">Login / Sign In</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO + CTA ============ -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>The Best Place for Your Cat & Dog Best Friends 🐶🐱</h1>
+      <p>Premium food, cute toys, and comfy accessories everything your pet needs in one place.</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">Shop Now</a>
+        <a href="#testimonials" class="btn btn-outline">Read Reviews</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCTS ============ -->
+  <section class="products" id="products">
+    <h2 class="section-title">Our Products</h2>
+    <p class="section-sub" id="searchStatus">All products for your beloved cats & dogs</p>
+
+    <div class="category-filters" id="categoryFilters"></div>
+
+    <div class="product-grid" id="productGrid">
+      <!-- Filled by JavaScript -->
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials" id="testimonials">
+    <h2 class="section-title">What Our Customers Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <p>"The cat food is top quality  my cat is healthier and more active now. Super fast delivery!"</p>
+        <div class="t-author">Rina, Persian Cat Owner</div>
+      </div>
+      <div class="testimonial-card">
+        <p>"The dog toys are adorable and super durable. My Golden Retriever loves playing with them."</p>
+        <div class="t-author">Budi, Golden Retriever Owner</div>
+      </div>
+      <div class="testimonial-card">
+        <p>"Friendly customer service I can ask about pet care through live chat. Highly recommended!"</p>
+        <div class="t-author">Sari, Owner of 2 Cats</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SUBSCRIBER OPT-IN ============ -->
+  <section class="subscribe" id="contact">
+    <div class="subscribe-box">
+      <h2>Get 10% Off Your First Order! 🎁</h2>
+      <p>Subscribe to Pawza's newsletter and enjoy exclusive weekly promos.</p>
+      <form class="subscribe-form" id="subscribeForm">
+        <input type="email" id="emailInput" placeholder="Enter your email" required />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p class="subscribe-msg" id="subscribeMsg"></p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p>© 2026 Pawza Pet Shop. Made with ❤️ for all the cute animals.</p>
+  </footer>
+
+  <!-- ============ CART DRAWER ============ -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Cart 🛒</h3>
+      <button id="cartClose">✕</button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <p class="cart-empty">Your cart is empty. Let's go shopping! 🐾</p>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">Rp 0</span>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ============ LOGIN MODAL ============ -->
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <h3>Login / Sign In</h3>
+      <form id="loginForm">
+        <input type="email" placeholder="Email" required />
+        <input type="password" placeholder="Password" required />
+        <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+      </form>
+      <p class="modal-note">Don't have an account? <a href="#">Sign up for free</a></p>
+    </div>
+  </div>
+
+  <!-- ============ LIVE CHAT ============ -->
+  <button class="chat-toggle" id="chatToggle" aria-label="Live chat">💬</button>
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+      <span>Pawza Support</span>
+      <button id="chatClose">✕</button>
+    </div>
+    <div class="chat-body" id="chatBody">
+      <div class="chat-msg bot">Hi there! 👋 How can we help you and your cat or dog today?</div>
+    </div>
+    <form class="chat-input" id="chatForm">
+      <input type="text" id="chatText" placeholder="Type a message..." autocomplete="off" />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
